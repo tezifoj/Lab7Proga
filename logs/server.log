@@ -1,0 +1,999 @@
+2026-04-05 22:24:49.886 [main] INFO  org.example.ServerConnector - Сервер успешно запущен на порту 6789
+2026-04-05 22:25:27.858 [main] INFO  org.example.ServerConnector - Получен запрос от 127.0.0.1:64247
+2026-04-05 22:25:27.862 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:64247
+2026-04-05 22:25:47.723 [main] INFO  org.example.ServerConnector - Получен запрос от 127.0.0.1:64247
+2026-04-05 22:25:47.723 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:64247
+2026-04-05 22:25:55.470 [main] INFO  org.example.ServerConnector - Получен запрос от 127.0.0.1:64247
+2026-04-05 22:25:55.502 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:64247
+2026-04-05 22:26:28.005 [main] INFO  org.example.ServerConnector - Получен запрос от 127.0.0.1:64247
+2026-04-05 22:27:57.521 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:64247
+2026-04-05 22:28:23.869 [main] INFO  org.example.ServerConnector - Сервер успешно запущен на порту 6789
+2026-04-05 22:28:33.969 [main] INFO  org.example.ServerConnector - Получен запрос от 127.0.0.1:53209
+2026-04-05 22:28:33.972 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:53209
+2026-04-05 22:28:49.604 [main] INFO  org.example.ServerConnector - Получен запрос от 127.0.0.1:53209
+2026-04-05 22:29:23.458 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:53209
+2026-04-05 22:29:34.272 [main] INFO  org.example.ServerConnector - Сервер успешно запущен на порту 6789
+2026-04-05 22:29:40.466 [main] INFO  org.example.ServerConnector - Получен запрос от 127.0.0.1:53209
+2026-04-05 22:30:07.137 [main] INFO  org.example.ServerConnector - Сервер успешно запущен на порту 6789
+2026-04-05 22:30:13.306 [main] INFO  org.example.ServerConnector - Получен запрос от 127.0.0.1:52893
+2026-04-05 22:30:13.309 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:52893
+2026-04-05 22:30:32.197 [main] INFO  org.example.ServerConnector - Получен запрос от 127.0.0.1:52893
+2026-04-05 22:33:15.307 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:52893
+2026-04-05 22:33:18.704 [main] INFO  org.example.ServerConnector - Сервер успешно запущен на порту 6789
+2026-04-05 22:33:22.679 [main] INFO  org.example.ServerConnector - Получен запрос от 127.0.0.1:57936
+2026-04-05 22:33:22.682 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:57936
+2026-04-05 22:33:26.918 [main] INFO  org.example.ServerConnector - Получен запрос от 127.0.0.1:57936
+2026-04-05 22:35:44.292 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:57936
+2026-04-05 22:35:48.292 [main] INFO  org.example.ServerConnector - Сервер успешно запущен на порту 6789
+2026-04-05 22:36:32.919 [main] INFO  org.example.ServerConnector - Получен запрос от 127.0.0.1:57936
+2026-04-05 22:49:24.128 [main] INFO  org.example.ServerConnector - Сервер успешно запущен на порту 6789
+2026-04-05 22:49:31.350 [main] INFO  org.example.ServerConnector - Получен запрос от 127.0.0.1:51431
+2026-04-05 22:49:31.352 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:51431
+2026-04-05 22:50:04.512 [main] INFO  org.example.ServerConnector - Получен запрос от 127.0.0.1:51431
+2026-04-05 22:50:20.515 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:51431
+2026-04-05 22:50:23.335 [main] INFO  org.example.ServerConnector - Сервер успешно запущен на порту 6789
+2026-04-05 22:50:27.331 [main] INFO  org.example.ServerConnector - Получен запрос от 127.0.0.1:63502
+2026-04-05 22:50:27.333 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:63502
+2026-04-05 22:51:02.538 [main] INFO  org.example.ServerConnector - Получен запрос от 127.0.0.1:63502
+2026-04-05 22:54:10.865 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:63502
+2026-04-05 22:54:14.357 [main] INFO  org.example.ServerConnector - Сервер успешно запущен на порту 6789
+2026-04-05 22:54:18.591 [main] INFO  org.example.ServerConnector - Получен запрос от 127.0.0.1:50021
+2026-04-05 22:54:18.593 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:50021
+2026-04-05 22:54:55.309 [main] INFO  org.example.ServerConnector - Получен запрос от 127.0.0.1:50021
+2026-04-06 20:30:16.143 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:50021
+2026-04-06 20:30:20.381 [main] INFO  org.example.ServerConnector - Сервер успешно запущен на порту 6789
+2026-04-06 20:30:31.933 [main] INFO  org.example.ServerConnector - Получен запрос от 127.0.0.1:50156
+2026-04-06 20:30:31.935 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:50156
+2026-04-06 20:30:53.983 [main] INFO  org.example.ServerConnector - Получен запрос от 127.0.0.1:50156
+2026-04-06 20:30:53.983 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:50156
+2026-04-06 20:31:35.713 [main] INFO  org.example.ServerConnector - Получен запрос от 127.0.0.1:50156
+2026-04-06 20:31:35.740 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:50156
+2026-04-06 20:32:06.962 [main] INFO  org.example.ServerConnector - Получен запрос от 127.0.0.1:50156
+2026-04-06 20:32:06.966 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:50156
+2026-04-06 20:32:27.094 [main] INFO  org.example.ServerConnector - Получен запрос от 127.0.0.1:50156
+2026-04-06 20:32:27.094 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:50156
+2026-04-06 20:33:39.364 [main] INFO  org.example.ServerConnector - Получен запрос от 127.0.0.1:50156
+2026-04-07 12:38:10.591 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:50156
+2026-04-07 12:48:44.830 [main] INFO  org.example.ServerConnector - Сервер успешно запущен на порту 6789
+2026-04-07 12:48:50.660 [main] INFO  org.example.ServerConnector - Получен запрос от 127.0.0.1:62407
+2026-04-07 12:48:50.660 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:62407 (1 чанков)
+2026-04-07 12:50:13.573 [main] INFO  org.example.ServerConnector - Получен запрос от 127.0.0.1:62407
+2026-04-07 12:50:33.776 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:62407 (1 чанков)
+2026-04-07 12:50:33.776 [main] INFO  org.example.ServerConnector - Получен запрос от 127.0.0.1:59568
+2026-04-07 12:50:33.776 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:59568 (1 чанков)
+2026-04-07 12:50:33.776 [main] INFO  org.example.ServerConnector - Получен запрос от 127.0.0.1:59569
+2026-04-07 12:50:33.776 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:59569 (1 чанков)
+2026-04-07 12:56:40.266 [main] INFO  org.example.ServerConnector - Сервер успешно запущен на порту 6789
+2026-04-07 12:56:59.272 [main] INFO  org.example.ServerConnector - Получен запрос от 127.0.0.1:50770
+2026-04-07 12:56:59.274 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:50770 (1 чанков)
+2026-04-07 12:57:08.509 [main] INFO  org.example.ServerConnector - Получен запрос от 127.0.0.1:50770
+2026-04-07 12:57:08.510 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:50770 (1 чанков)
+2026-04-07 12:57:21.798 [main] INFO  org.example.ServerConnector - Сервер успешно запущен на порту 6789
+2026-04-07 12:57:51.986 [main] INFO  org.example.ServerConnector - Сервер успешно запущен на порту 6789
+2026-04-07 12:57:53.398 [main] INFO  org.example.ServerConnector - Получен запрос от 127.0.0.1:63170
+2026-04-07 12:57:53.405 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:63170 (1 чанков)
+2026-04-07 13:04:49.555 [main] INFO  org.example.ServerConnector - Сервер успешно запущен на порту 6789
+2026-04-07 13:07:52.116 [main] INFO  org.example.ServerConnector - Получен запрос от 127.0.0.1:63170
+2026-04-07 13:08:23.583 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:63170 (1 чанков)
+2026-04-07 13:08:23.587 [main] INFO  org.example.ServerConnector - Получен запрос от 127.0.0.1:54831
+2026-04-07 13:08:23.587 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:54831 (1 чанков)
+2026-04-07 13:08:23.591 [main] INFO  org.example.ServerConnector - Получен запрос от 127.0.0.1:60357
+2026-04-07 13:08:23.591 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:60357 (1 чанков)
+2026-04-07 13:08:32.093 [main] INFO  org.example.ServerConnector - Получен запрос от 127.0.0.1:57949
+2026-04-07 13:08:32.093 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:57949 (1 чанков)
+2026-04-07 13:14:40.066 [main] INFO  org.example.ServerConnector - Сервер успешно запущен на порту 6789
+2026-04-07 13:15:33.263 [main] INFO  org.example.ServerConnector - Получен запрос от 127.0.0.1:57949
+2026-04-07 13:23:40.929 [main] INFO  org.example.ServerConnector - Сервер успешно запущен на порту 6789
+2026-04-07 13:24:03.459 [main] INFO  org.example.ServerConnector - Сервер успешно запущен на порту 6789
+2026-04-07 13:24:08.293 [main] INFO  org.example.ServerConnector - Получен запрос: null
+2026-04-07 13:24:08.302 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:52113 (1 чанков)
+2026-04-07 13:24:08.336 [main] INFO  org.example.ServerConnector - Получен запрос: null
+2026-04-07 13:24:08.336 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:52114 (1 чанков)
+2026-04-07 13:24:18.360 [main] INFO  org.example.ServerConnector - Получен запрос: null
+2026-04-07 13:24:18.360 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:62146 (1 чанков)
+2026-04-07 13:24:28.402 [main] INFO  org.example.ServerConnector - Получен запрос: null
+2026-04-07 13:24:28.402 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:62147 (1 чанков)
+2026-04-07 13:24:38.425 [main] INFO  org.example.ServerConnector - Получен запрос: null
+2026-04-07 13:24:38.425 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:63168 (1 чанков)
+2026-04-07 13:24:48.457 [main] INFO  org.example.ServerConnector - Получен запрос: null
+2026-04-07 13:24:48.457 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:54869 (1 чанков)
+2026-04-07 13:25:16.644 [main] INFO  org.example.ServerConnector - Сервер успешно запущен на порту 6789
+2026-04-07 13:25:20.980 [main] INFO  org.example.ServerConnector - Получен запрос: null
+2026-04-07 13:25:20.988 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:56623 (1 чанков)
+2026-04-07 13:25:32.898 [main] INFO  org.example.ServerConnector - Получен запрос: Info
+2026-04-07 13:25:32.904 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:56623 (1 чанков)
+2026-04-07 13:26:17.989 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-07 13:32:18.153 [main] INFO  org.example.ServerConnector - Сервер успешно запущен на порту 6789
+2026-04-07 13:32:21.601 [main] INFO  org.example.ServerConnector - Получен запрос: null
+2026-04-07 13:32:21.601 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:65015 (1 чанков)
+2026-04-07 13:32:51.570 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-07 13:32:51.574 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:65015 (1 чанков)
+2026-04-07 13:33:26.658 [main] INFO  org.example.ServerConnector - Получен запрос: Show
+2026-04-07 13:33:26.680 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:65015 (1 чанков)
+2026-04-07 13:39:20.544 [main] INFO  org.example.ServerConnector - Сервер успешно запущен на порту 6789
+2026-04-07 13:39:28.553 [main] INFO  org.example.ServerConnector - Получен запрос: null
+2026-04-07 13:39:28.553 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:56756 (1 чанков)
+2026-04-07 13:39:56.704 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-07 13:39:56.713 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:56756 (1 чанков)
+2026-04-07 13:44:37.004 [main] INFO  org.example.ServerConnector - Сервер успешно запущен на порту 6789
+2026-04-07 13:44:40.584 [main] INFO  org.example.ServerConnector - Получен запрос: null
+2026-04-07 13:44:40.589 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:60003 (1 чанков)
+2026-04-07 13:45:27.707 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-07 13:45:27.715 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:60003 (1 чанков)
+2026-04-07 13:45:27.729 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-07 13:45:27.729 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:60003 (1 чанков)
+2026-04-07 13:45:27.750 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-07 13:45:27.750 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:60003 (1 чанков)
+2026-04-07 13:45:27.783 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-07 13:45:27.783 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:60003 (1 чанков)
+2026-04-07 13:45:27.812 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-07 13:45:27.812 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:60003 (1 чанков)
+2026-04-07 13:45:27.834 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-07 13:45:27.834 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:60003 (1 чанков)
+2026-04-07 14:00:42.930 [main] INFO  org.example.ServerConnector - Сервер успешно запущен на порту 6789
+2026-04-07 14:00:50.694 [main] INFO  org.example.ServerConnector - Получен запрос: null
+2026-04-07 14:00:50.697 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:60415 (1 чанков)
+2026-04-07 14:01:04.893 [main] INFO  org.example.ServerConnector - Сервер успешно запущен на порту 6789
+2026-04-07 14:01:11.302 [main] INFO  org.example.ServerConnector - Получен запрос: null
+2026-04-07 14:01:11.304 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:51842 (1 чанков)
+2026-04-07 14:02:12.414 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-07 14:02:12.420 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:51842 (1 чанков)
+2026-04-07 14:02:12.436 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-07 14:02:12.437 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:51842 (1 чанков)
+2026-04-07 14:02:12.467 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-07 14:02:12.468 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:51842 (1 чанков)
+2026-04-07 14:02:12.501 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-07 14:02:12.502 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:51842 (1 чанков)
+2026-04-07 14:02:12.526 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-07 14:02:12.527 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:51842 (1 чанков)
+2026-04-07 14:02:12.557 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-07 14:02:12.558 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:51842 (1 чанков)
+2026-04-07 14:04:54.841 [main] INFO  org.example.ServerConnector - Получен запрос: null
+2026-04-07 14:04:54.843 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:58542 (1 чанков)
+2026-04-07 14:08:02.623 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-07 14:08:02.625 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:58542 (1 чанков)
+2026-04-07 14:08:02.640 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-07 14:08:02.641 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:58542 (1 чанков)
+2026-04-07 14:08:02.659 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-07 14:08:02.660 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:58542 (1 чанков)
+2026-04-07 14:08:02.690 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-07 14:08:02.691 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:58542 (1 чанков)
+2026-04-07 14:08:02.722 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-07 14:08:02.724 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:58542 (1 чанков)
+2026-04-07 14:08:02.751 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-07 14:08:02.753 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:58542 (1 чанков)
+2026-04-08 18:03:00.213 [main] INFO  org.example.ServerConnector - Сервер успешно запущен на порту 6789
+2026-04-08 18:03:07.708 [main] INFO  org.example.ServerConnector - Получен запрос: null
+2026-04-08 18:03:07.711 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:54352 (1 чанков)
+2026-04-08 18:03:38.293 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-08 18:03:38.300 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:54352 (1 чанков)
+2026-04-08 18:03:38.319 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-08 18:03:38.320 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:54352 (1 чанков)
+2026-04-08 18:03:38.351 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-08 18:03:38.355 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:54352 (1 чанков)
+2026-04-08 18:03:38.381 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-08 18:03:38.383 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:54352 (1 чанков)
+2026-04-08 18:03:38.412 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-08 18:03:38.414 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:54352 (1 чанков)
+2026-04-08 18:03:38.446 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-08 18:03:38.447 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:54352 (1 чанков)
+2026-04-08 18:04:04.491 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-08 18:04:04.493 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:54352 (1 чанков)
+2026-04-08 18:04:38.329 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-08 18:04:38.330 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:54352 (1 чанков)
+2026-04-08 18:04:48.297 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-08 18:04:48.299 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:54352 (1 чанков)
+2026-04-08 18:07:50.157 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-08 18:07:50.160 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:54352 (1 чанков)
+2026-04-08 18:09:39.945 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-08 18:09:39.946 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:54352 (1 чанков)
+2026-04-08 18:12:12.692 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-08 18:12:12.696 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:54352 (1 чанков)
+2026-04-08 18:40:04.757 [main] INFO  org.example.ServerConnector - Сервер успешно запущен на порту 6789
+2026-04-08 18:40:10.363 [main] INFO  org.example.ServerConnector - Получен запрос: null
+2026-04-08 18:40:10.366 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:57180 (1 чанков)
+2026-04-08 18:40:32.103 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-08 18:40:32.109 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:57180 (1 чанков)
+2026-04-08 18:49:02.530 [main] INFO  org.example.ServerConnector - Сервер успешно запущен на порту 6789
+2026-04-08 18:49:05.614 [main] INFO  org.example.ServerConnector - Получен запрос: null
+2026-04-08 18:49:05.620 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:56190 (1 чанков)
+2026-04-08 18:49:26.869 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-08 18:49:26.876 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:56190 (1 чанков)
+2026-04-08 18:53:17.231 [main] INFO  org.example.ServerConnector - Сервер успешно запущен на порту 6789
+2026-04-08 18:53:21.040 [main] INFO  org.example.ServerConnector - Получен запрос: null
+2026-04-08 18:53:21.042 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:58317 (2 чанков)
+2026-04-08 18:53:21.044 [main] ERROR org.example.ServerConnector - Ошибка десериализации запроса
+java.io.EOFException
+	at java.base/java.io.ObjectInputStream$PeekInputStream.readFully(ObjectInputStream.java:2933)
+	at java.base/java.io.ObjectInputStream$BlockDataInputStream.readShort(ObjectInputStream.java:3428)
+	at java.base/java.io.ObjectInputStream.readStreamHeader(ObjectInputStream.java:985)
+	at java.base/java.io.ObjectInputStream.<init>(ObjectInputStream.java:416)
+	at org.example.ServerConnector.getRequest(ServerConnector.java:93)
+	at org.example.Server.run(Server.java:95)
+	at org.example.ServerMain.main(ServerMain.java:52)
+2026-04-08 18:53:24.285 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-08 18:53:24.292 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:58317 (2 чанков)
+2026-04-08 18:53:24.293 [main] ERROR org.example.ServerConnector - Ошибка десериализации запроса
+java.io.EOFException
+	at java.base/java.io.ObjectInputStream$PeekInputStream.readFully(ObjectInputStream.java:2933)
+	at java.base/java.io.ObjectInputStream$BlockDataInputStream.readShort(ObjectInputStream.java:3428)
+	at java.base/java.io.ObjectInputStream.readStreamHeader(ObjectInputStream.java:985)
+	at java.base/java.io.ObjectInputStream.<init>(ObjectInputStream.java:416)
+	at org.example.ServerConnector.getRequest(ServerConnector.java:93)
+	at org.example.Server.run(Server.java:95)
+	at org.example.ServerMain.main(ServerMain.java:52)
+2026-04-08 18:57:16.198 [main] INFO  org.example.ServerConnector - Сервер успешно запущен на порту 6789
+2026-04-08 18:57:21.310 [main] INFO  org.example.ServerConnector - Получен запрос: null
+2026-04-08 18:57:21.313 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:57041 (2 чанков)
+2026-04-08 18:57:21.314 [main] ERROR org.example.ServerConnector - Ошибка десериализации запроса
+java.io.EOFException
+	at java.base/java.io.ObjectInputStream$PeekInputStream.readFully(ObjectInputStream.java:2933)
+	at java.base/java.io.ObjectInputStream$BlockDataInputStream.readShort(ObjectInputStream.java:3428)
+	at java.base/java.io.ObjectInputStream.readStreamHeader(ObjectInputStream.java:985)
+	at java.base/java.io.ObjectInputStream.<init>(ObjectInputStream.java:416)
+	at org.example.ServerConnector.getRequest(ServerConnector.java:93)
+	at org.example.Server.run(Server.java:95)
+	at org.example.ServerMain.main(ServerMain.java:52)
+2026-04-08 18:57:24.046 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-08 18:57:24.053 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:57041 (2 чанков)
+2026-04-08 18:57:24.054 [main] ERROR org.example.ServerConnector - Ошибка десериализации запроса
+java.io.EOFException
+	at java.base/java.io.ObjectInputStream$PeekInputStream.readFully(ObjectInputStream.java:2933)
+	at java.base/java.io.ObjectInputStream$BlockDataInputStream.readShort(ObjectInputStream.java:3428)
+	at java.base/java.io.ObjectInputStream.readStreamHeader(ObjectInputStream.java:985)
+	at java.base/java.io.ObjectInputStream.<init>(ObjectInputStream.java:416)
+	at org.example.ServerConnector.getRequest(ServerConnector.java:93)
+	at org.example.Server.run(Server.java:95)
+	at org.example.ServerMain.main(ServerMain.java:52)
+2026-04-08 18:59:24.042 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-08 18:59:24.045 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:57041 (2 чанков)
+2026-04-08 18:59:24.045 [main] ERROR org.example.ServerConnector - Ошибка десериализации запроса
+java.io.EOFException
+	at java.base/java.io.ObjectInputStream$PeekInputStream.readFully(ObjectInputStream.java:2933)
+	at java.base/java.io.ObjectInputStream$BlockDataInputStream.readShort(ObjectInputStream.java:3428)
+	at java.base/java.io.ObjectInputStream.readStreamHeader(ObjectInputStream.java:985)
+	at java.base/java.io.ObjectInputStream.<init>(ObjectInputStream.java:416)
+	at org.example.ServerConnector.getRequest(ServerConnector.java:93)
+	at org.example.Server.run(Server.java:95)
+	at org.example.ServerMain.main(ServerMain.java:52)
+2026-04-08 19:00:00.877 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-08 19:00:00.881 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:57041 (2 чанков)
+2026-04-08 19:00:00.882 [main] ERROR org.example.ServerConnector - Ошибка десериализации запроса
+java.io.EOFException
+	at java.base/java.io.ObjectInputStream$PeekInputStream.readFully(ObjectInputStream.java:2933)
+	at java.base/java.io.ObjectInputStream$BlockDataInputStream.readShort(ObjectInputStream.java:3428)
+	at java.base/java.io.ObjectInputStream.readStreamHeader(ObjectInputStream.java:985)
+	at java.base/java.io.ObjectInputStream.<init>(ObjectInputStream.java:416)
+	at org.example.ServerConnector.getRequest(ServerConnector.java:93)
+	at org.example.Server.run(Server.java:95)
+	at org.example.ServerMain.main(ServerMain.java:52)
+2026-04-08 19:00:45.058 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-08 19:00:45.059 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:57041 (2 чанков)
+2026-04-08 19:00:45.059 [main] ERROR org.example.ServerConnector - Ошибка десериализации запроса
+java.io.EOFException
+	at java.base/java.io.ObjectInputStream$PeekInputStream.readFully(ObjectInputStream.java:2933)
+	at java.base/java.io.ObjectInputStream$BlockDataInputStream.readShort(ObjectInputStream.java:3428)
+	at java.base/java.io.ObjectInputStream.readStreamHeader(ObjectInputStream.java:985)
+	at java.base/java.io.ObjectInputStream.<init>(ObjectInputStream.java:416)
+	at org.example.ServerConnector.getRequest(ServerConnector.java:93)
+	at org.example.Server.run(Server.java:95)
+	at org.example.ServerMain.main(ServerMain.java:52)
+2026-04-08 19:04:05.450 [main] INFO  org.example.ServerConnector - Сервер успешно запущен на порту 6789
+2026-04-08 19:04:09.611 [main] INFO  org.example.ServerConnector - Получен запрос: null
+2026-04-08 19:04:09.615 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:49966 (1 чанков)
+2026-04-08 19:04:12.752 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-08 19:04:12.760 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:49966 (1 чанков)
+2026-04-08 19:40:33.854 [main] INFO  org.example.ServerConnector - Сервер успешно запущен на порту 6789
+2026-04-08 19:40:43.603 [main] INFO  org.example.ServerConnector - Получен запрос: null
+2026-04-08 19:40:43.606 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:56087 (1 чанков)
+2026-04-08 19:41:08.137 [main] ERROR org.example.ServerConnector - Ошибка десериализации запроса
+java.io.EOFException
+	at java.base/java.io.ObjectInputStream$PeekInputStream.readFully(ObjectInputStream.java:2933)
+	at java.base/java.io.ObjectInputStream$BlockDataInputStream.readUTFBody(ObjectInputStream.java:3710)
+	at java.base/java.io.ObjectInputStream$BlockDataInputStream.readLongUTF(ObjectInputStream.java:3673)
+	at java.base/java.io.ObjectInputStream.readString(ObjectInputStream.java:2121)
+	at java.base/java.io.ObjectInputStream.readObject0(ObjectInputStream.java:1744)
+	at java.base/java.io.ObjectInputStream$FieldValues.<init>(ObjectInputStream.java:2618)
+	at java.base/java.io.ObjectInputStream.readSerialData(ObjectInputStream.java:2469)
+	at java.base/java.io.ObjectInputStream.readOrdinaryObject(ObjectInputStream.java:2284)
+	at java.base/java.io.ObjectInputStream.readObject0(ObjectInputStream.java:1762)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:540)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:498)
+	at org.example.ServerConnector.getRequest(ServerConnector.java:94)
+	at org.example.Server.run(Server.java:95)
+	at org.example.ServerMain.main(ServerMain.java:52)
+2026-04-08 19:41:08.140 [main] ERROR org.example.ServerConnector - Ошибка десериализации запроса
+java.io.StreamCorruptedException: invalid stream header: 31313131
+	at java.base/java.io.ObjectInputStream.readStreamHeader(ObjectInputStream.java:989)
+	at java.base/java.io.ObjectInputStream.<init>(ObjectInputStream.java:416)
+	at org.example.ServerConnector.getRequest(ServerConnector.java:93)
+	at org.example.Server.run(Server.java:95)
+	at org.example.ServerMain.main(ServerMain.java:52)
+2026-04-08 19:44:56.940 [main] INFO  org.example.ServerConnector - Сервер успешно запущен на порту 6789
+2026-04-08 19:45:08.608 [main] INFO  org.example.ServerConnector - Получен запрос: null
+2026-04-08 19:45:08.612 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:56479 (1 чанков)
+2026-04-08 19:45:27.555 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-08 19:45:27.565 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:56479 (1 чанков)
+2026-04-08 19:50:14.673 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-08 19:50:14.675 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:56479 (1 чанков)
+2026-04-08 19:57:47.730 [main] INFO  org.example.ServerConnector - Сервер успешно запущен на порту 6789
+2026-04-08 19:58:09.311 [main] INFO  org.example.ServerConnector - Получен запрос: null
+2026-04-08 19:58:09.315 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:53709 (1 чанков)
+2026-04-08 19:58:15.339 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-08 19:58:15.345 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:53709 (1 чанков)
+2026-04-08 19:59:20.463 [main] INFO  org.example.ServerConnector - Сервер успешно запущен на порту 6789
+2026-04-08 19:59:25.306 [main] INFO  org.example.ServerConnector - Получен запрос: null
+2026-04-08 19:59:25.309 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:50850 (1 чанков)
+2026-04-08 20:00:06.067 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-08 20:00:06.074 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:50850 (1 чанков)
+2026-04-08 20:06:50.322 [main] INFO  org.example.ServerConnector - Сервер успешно запущен на порту 6789
+2026-04-08 20:06:55.258 [main] INFO  org.example.ServerConnector - Получен запрос: null
+2026-04-08 20:06:55.260 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:64589 (1 чанков)
+2026-04-08 20:07:23.175 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-08 20:07:23.183 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:64589 (1 чанков)
+2026-04-10 14:31:48.976 [main] INFO  org.example.ServerConnector - Сервер успешно запущен на порту 6789
+2026-04-10 14:31:58.312 [main] INFO  org.example.ServerConnector - Получен запрос: null
+2026-04-10 14:31:58.315 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:53120 (1 чанков)
+2026-04-10 14:32:22.941 [main] INFO  org.example.ServerConnector - Получен запрос: RemoveGreater
+2026-04-10 14:32:22.943 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:53120 (1 чанков)
+2026-04-10 14:33:04.108 [main] INFO  org.example.ServerConnector - Получен запрос: RemoveGreater
+2026-04-10 14:33:04.114 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:53120 (1 чанков)
+2026-04-10 14:33:43.130 [main] INFO  org.example.ServerConnector - Получен запрос: RemoveGreater
+2026-04-10 14:33:43.130 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:53120 (1 чанков)
+2026-04-10 15:09:48.275 [main] INFO  org.example.ServerConnector - Сервер успешно запущен на порту 6789
+2026-04-10 15:09:53.790 [main] INFO  org.example.ServerConnector - Получен запрос: null
+2026-04-10 15:09:53.792 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:60352 (1 чанков)
+2026-04-10 15:12:48.766 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-10 15:12:48.773 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:60352 (1 чанков)
+2026-04-15 13:01:44.313 [main] INFO  org.example.ServerConnector - Сервер успешно запущен на порту 6789
+2026-04-15 13:01:53.889 [main] INFO  org.example.ServerConnector - Получен запрос: null
+2026-04-15 13:01:53.891 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:50820 (1 чанков)
+2026-04-17 21:21:11.659 [main] INFO  org.example.ServerConnector - Сервер успешно запущен на порту 6789
+2026-04-17 21:21:18.414 [main] INFO  org.example.ServerConnector - Получен запрос: null
+2026-04-17 21:21:18.416 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:63202 (1 чанков)
+2026-04-17 21:21:32.038 [main] INFO  org.example.ServerConnector - Получен запрос: Add
+2026-04-17 21:21:32.045 [main] INFO  org.example.ServerConnector - Ответ успешно отправлен на 127.0.0.1:63202 (1 чанков)
+2026-04-17 22:20:38.946 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789. Буферы увеличены.
+2026-04-17 22:20:45.665 [main] INFO  org.example.ServerConnector - Получена команда: null
+2026-04-17 22:20:45.669 [main] INFO  org.example.ServerConnector - Ответ отправлен (1 чанков, 285 байт всего)
+2026-04-17 22:21:51.241 [main] INFO  org.example.ServerConnector - Получена команда: add
+2026-04-17 22:21:51.253 [main] INFO  org.example.ServerConnector - Ответ отправлен (1 чанков, 296 байт всего)
+2026-05-23 01:50:27.875 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789
+2026-05-23 01:53:09.573 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789
+2026-05-23 01:53:16.632 [ForkJoinPool-1-worker-5] ERROR org.example.ServerConnector - Ошибка десериализации (размер 255 байт)
+java.io.InvalidClassException: org.example.network.Container; local class incompatible: stream classdesc serialVersionUID = 6487958568902823228, local class serialVersionUID = 1
+	at java.base/java.io.ObjectStreamClass.initNonProxy(ObjectStreamClass.java:598)
+	at java.base/java.io.ObjectInputStream.readNonProxyDesc(ObjectInputStream.java:2078)
+	at java.base/java.io.ObjectInputStream.readClassDesc(ObjectInputStream.java:1927)
+	at java.base/java.io.ObjectInputStream.readOrdinaryObject(ObjectInputStream.java:2252)
+	at java.base/java.io.ObjectInputStream.readObject0(ObjectInputStream.java:1762)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:540)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:498)
+	at org.example.ServerConnector.deserialize(ServerConnector.java:94)
+	at org.example.ServerConnector.getRequest(ServerConnector.java:57)
+	at org.example.Server.lambda$run$3(Server.java:122)
+	at java.base/java.util.concurrent.ForkJoinTask$AdaptedRunnableAction.exec(ForkJoinTask.java:1403)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1310)
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1841)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1806)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188)
+2026-05-23 01:56:17.451 [main] ERROR org.example.ServerConnector - Ошибка запуска сервера на порту 6789
+java.net.BindException: Address already in use: bind
+	at java.base/sun.nio.ch.Net.bind0(Native Method)
+	at java.base/sun.nio.ch.Net.bind(Net.java:565)
+	at java.base/sun.nio.ch.DatagramChannelImpl.bindInternal(DatagramChannelImpl.java:1329)
+	at java.base/sun.nio.ch.DatagramChannelImpl.bind(DatagramChannelImpl.java:1299)
+	at java.base/sun.nio.ch.DatagramSocketAdaptor.bind(DatagramSocketAdaptor.java:108)
+	at java.base/java.net.DatagramSocket.createDelegate(DatagramSocket.java:1425)
+	at java.base/java.net.DatagramSocket.<init>(DatagramSocket.java:328)
+	at java.base/java.net.DatagramSocket.<init>(DatagramSocket.java:387)
+	at java.base/java.net.DatagramSocket.<init>(DatagramSocket.java:353)
+	at org.example.ServerConnector.startPolling(ServerConnector.java:30)
+	at org.example.Server.run(Server.java:109)
+	at org.example.ServerMain.main(ServerMain.java:72)
+2026-05-23 01:56:50.400 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789
+2026-05-23 02:02:24.240 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789
+2026-05-23 02:02:31.919 [ForkJoinPool-1-worker-3] ERROR org.example.ServerConnector - Ошибка десериализации (размер 255 байт)
+java.io.InvalidClassException: org.example.network.Container; local class incompatible: stream classdesc serialVersionUID = 6487958568902823228, local class serialVersionUID = 1
+	at java.base/java.io.ObjectStreamClass.initNonProxy(ObjectStreamClass.java:598)
+	at java.base/java.io.ObjectInputStream.readNonProxyDesc(ObjectInputStream.java:2078)
+	at java.base/java.io.ObjectInputStream.readClassDesc(ObjectInputStream.java:1927)
+	at java.base/java.io.ObjectInputStream.readOrdinaryObject(ObjectInputStream.java:2252)
+	at java.base/java.io.ObjectInputStream.readObject0(ObjectInputStream.java:1762)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:540)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:498)
+	at org.example.ServerConnector.deserialize(ServerConnector.java:94)
+	at org.example.ServerConnector.getRequest(ServerConnector.java:57)
+	at org.example.Server.lambda$run$3(Server.java:122)
+	at java.base/java.util.concurrent.ForkJoinTask$AdaptedRunnableAction.exec(ForkJoinTask.java:1403)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1310)
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1841)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1806)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188)
+2026-05-23 03:02:13.228 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789
+2026-05-23 03:07:08.372 [main] ERROR org.example.ServerConnector - Ошибка запуска сервера на порту 6789
+java.net.BindException: Address already in use: bind
+	at java.base/sun.nio.ch.Net.bind0(Native Method)
+	at java.base/sun.nio.ch.Net.bind(Net.java:565)
+	at java.base/sun.nio.ch.DatagramChannelImpl.bindInternal(DatagramChannelImpl.java:1329)
+	at java.base/sun.nio.ch.DatagramChannelImpl.bind(DatagramChannelImpl.java:1299)
+	at java.base/sun.nio.ch.DatagramSocketAdaptor.bind(DatagramSocketAdaptor.java:108)
+	at java.base/java.net.DatagramSocket.createDelegate(DatagramSocket.java:1425)
+	at java.base/java.net.DatagramSocket.<init>(DatagramSocket.java:328)
+	at java.base/java.net.DatagramSocket.<init>(DatagramSocket.java:387)
+	at java.base/java.net.DatagramSocket.<init>(DatagramSocket.java:353)
+	at org.example.ServerConnector.startPolling(ServerConnector.java:30)
+	at org.example.Server.run(Server.java:109)
+	at org.example.ServerMain.main(ServerMain.java:72)
+2026-05-23 03:08:34.666 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789
+2026-05-23 03:08:42.035 [ForkJoinPool-1-worker-1] ERROR org.example.ServerConnector - Ошибка десериализации (размер 255 байт)
+java.io.InvalidClassException: org.example.network.Container; local class incompatible: stream classdesc serialVersionUID = 6487958568902823228, local class serialVersionUID = 1
+	at java.base/java.io.ObjectStreamClass.initNonProxy(ObjectStreamClass.java:598)
+	at java.base/java.io.ObjectInputStream.readNonProxyDesc(ObjectInputStream.java:2078)
+	at java.base/java.io.ObjectInputStream.readClassDesc(ObjectInputStream.java:1927)
+	at java.base/java.io.ObjectInputStream.readOrdinaryObject(ObjectInputStream.java:2252)
+	at java.base/java.io.ObjectInputStream.readObject0(ObjectInputStream.java:1762)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:540)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:498)
+	at org.example.ServerConnector.deserialize(ServerConnector.java:94)
+	at org.example.ServerConnector.getRequest(ServerConnector.java:57)
+	at org.example.Server.lambda$run$3(Server.java:122)
+	at java.base/java.util.concurrent.ForkJoinTask$AdaptedRunnableAction.exec(ForkJoinTask.java:1403)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1310)
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1841)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1806)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188)
+2026-05-23 03:18:18.705 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789
+2026-05-23 03:18:26.626 [ForkJoinPool-1-worker-2] ERROR org.example.ServerConnector - Ошибка десериализации (размер 255 байт)
+java.io.InvalidClassException: org.example.network.Container; local class incompatible: stream classdesc serialVersionUID = 6487958568902823228, local class serialVersionUID = 1
+	at java.base/java.io.ObjectStreamClass.initNonProxy(ObjectStreamClass.java:598)
+	at java.base/java.io.ObjectInputStream.readNonProxyDesc(ObjectInputStream.java:2078)
+	at java.base/java.io.ObjectInputStream.readClassDesc(ObjectInputStream.java:1927)
+	at java.base/java.io.ObjectInputStream.readOrdinaryObject(ObjectInputStream.java:2252)
+	at java.base/java.io.ObjectInputStream.readObject0(ObjectInputStream.java:1762)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:540)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:498)
+	at org.example.ServerConnector.deserialize(ServerConnector.java:94)
+	at org.example.ServerConnector.getRequest(ServerConnector.java:57)
+	at org.example.Server.lambda$run$3(Server.java:122)
+	at java.base/java.util.concurrent.ForkJoinTask$AdaptedRunnableAction.exec(ForkJoinTask.java:1403)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1310)
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1841)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1806)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188)
+2026-05-23 03:24:25.041 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789
+2026-05-23 03:24:29.364 [main] ERROR org.example.ServerConnector - Ошибка десериализации (размер 255 байт)
+java.io.InvalidClassException: org.example.network.Container; local class incompatible: stream classdesc serialVersionUID = 6487958568902823228, local class serialVersionUID = 1
+	at java.base/java.io.ObjectStreamClass.initNonProxy(ObjectStreamClass.java:598)
+	at java.base/java.io.ObjectInputStream.readNonProxyDesc(ObjectInputStream.java:2078)
+	at java.base/java.io.ObjectInputStream.readClassDesc(ObjectInputStream.java:1927)
+	at java.base/java.io.ObjectInputStream.readOrdinaryObject(ObjectInputStream.java:2252)
+	at java.base/java.io.ObjectInputStream.readObject0(ObjectInputStream.java:1762)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:540)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:498)
+	at org.example.ServerConnector.deserialize(ServerConnector.java:94)
+	at org.example.ServerConnector.getRequest(ServerConnector.java:57)
+	at org.example.Server.run(Server.java:121)
+	at org.example.ServerMain.main(ServerMain.java:72)
+2026-05-23 03:24:59.361 [main] ERROR org.example.ServerConnector - Ошибка десериализации (размер 255 байт)
+java.io.InvalidClassException: org.example.network.Container; local class incompatible: stream classdesc serialVersionUID = 6487958568902823228, local class serialVersionUID = 1
+	at java.base/java.io.ObjectStreamClass.initNonProxy(ObjectStreamClass.java:598)
+	at java.base/java.io.ObjectInputStream.readNonProxyDesc(ObjectInputStream.java:2078)
+	at java.base/java.io.ObjectInputStream.readClassDesc(ObjectInputStream.java:1927)
+	at java.base/java.io.ObjectInputStream.readOrdinaryObject(ObjectInputStream.java:2252)
+	at java.base/java.io.ObjectInputStream.readObject0(ObjectInputStream.java:1762)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:540)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:498)
+	at org.example.ServerConnector.deserialize(ServerConnector.java:94)
+	at org.example.ServerConnector.getRequest(ServerConnector.java:57)
+	at org.example.Server.run(Server.java:121)
+	at org.example.ServerMain.main(ServerMain.java:72)
+2026-05-23 03:25:39.369 [main] ERROR org.example.ServerConnector - Ошибка десериализации (размер 255 байт)
+java.io.InvalidClassException: org.example.network.Container; local class incompatible: stream classdesc serialVersionUID = 6487958568902823228, local class serialVersionUID = 1
+	at java.base/java.io.ObjectStreamClass.initNonProxy(ObjectStreamClass.java:598)
+	at java.base/java.io.ObjectInputStream.readNonProxyDesc(ObjectInputStream.java:2078)
+	at java.base/java.io.ObjectInputStream.readClassDesc(ObjectInputStream.java:1927)
+	at java.base/java.io.ObjectInputStream.readOrdinaryObject(ObjectInputStream.java:2252)
+	at java.base/java.io.ObjectInputStream.readObject0(ObjectInputStream.java:1762)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:540)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:498)
+	at org.example.ServerConnector.deserialize(ServerConnector.java:94)
+	at org.example.ServerConnector.getRequest(ServerConnector.java:57)
+	at org.example.Server.run(Server.java:121)
+	at org.example.ServerMain.main(ServerMain.java:72)
+2026-05-23 03:26:19.375 [main] ERROR org.example.ServerConnector - Ошибка десериализации (размер 255 байт)
+java.io.InvalidClassException: org.example.network.Container; local class incompatible: stream classdesc serialVersionUID = 6487958568902823228, local class serialVersionUID = 1
+	at java.base/java.io.ObjectStreamClass.initNonProxy(ObjectStreamClass.java:598)
+	at java.base/java.io.ObjectInputStream.readNonProxyDesc(ObjectInputStream.java:2078)
+	at java.base/java.io.ObjectInputStream.readClassDesc(ObjectInputStream.java:1927)
+	at java.base/java.io.ObjectInputStream.readOrdinaryObject(ObjectInputStream.java:2252)
+	at java.base/java.io.ObjectInputStream.readObject0(ObjectInputStream.java:1762)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:540)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:498)
+	at org.example.ServerConnector.deserialize(ServerConnector.java:94)
+	at org.example.ServerConnector.getRequest(ServerConnector.java:57)
+	at org.example.Server.run(Server.java:121)
+	at org.example.ServerMain.main(ServerMain.java:72)
+2026-05-23 03:26:59.384 [main] ERROR org.example.ServerConnector - Ошибка десериализации (размер 255 байт)
+java.io.InvalidClassException: org.example.network.Container; local class incompatible: stream classdesc serialVersionUID = 6487958568902823228, local class serialVersionUID = 1
+	at java.base/java.io.ObjectStreamClass.initNonProxy(ObjectStreamClass.java:598)
+	at java.base/java.io.ObjectInputStream.readNonProxyDesc(ObjectInputStream.java:2078)
+	at java.base/java.io.ObjectInputStream.readClassDesc(ObjectInputStream.java:1927)
+	at java.base/java.io.ObjectInputStream.readOrdinaryObject(ObjectInputStream.java:2252)
+	at java.base/java.io.ObjectInputStream.readObject0(ObjectInputStream.java:1762)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:540)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:498)
+	at org.example.ServerConnector.deserialize(ServerConnector.java:94)
+	at org.example.ServerConnector.getRequest(ServerConnector.java:57)
+	at org.example.Server.run(Server.java:121)
+	at org.example.ServerMain.main(ServerMain.java:72)
+2026-05-23 03:27:39.396 [main] ERROR org.example.ServerConnector - Ошибка десериализации (размер 255 байт)
+java.io.InvalidClassException: org.example.network.Container; local class incompatible: stream classdesc serialVersionUID = 6487958568902823228, local class serialVersionUID = 1
+	at java.base/java.io.ObjectStreamClass.initNonProxy(ObjectStreamClass.java:598)
+	at java.base/java.io.ObjectInputStream.readNonProxyDesc(ObjectInputStream.java:2078)
+	at java.base/java.io.ObjectInputStream.readClassDesc(ObjectInputStream.java:1927)
+	at java.base/java.io.ObjectInputStream.readOrdinaryObject(ObjectInputStream.java:2252)
+	at java.base/java.io.ObjectInputStream.readObject0(ObjectInputStream.java:1762)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:540)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:498)
+	at org.example.ServerConnector.deserialize(ServerConnector.java:94)
+	at org.example.ServerConnector.getRequest(ServerConnector.java:57)
+	at org.example.Server.run(Server.java:121)
+	at org.example.ServerMain.main(ServerMain.java:72)
+2026-05-23 10:44:56.698 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789
+2026-05-23 10:45:04.279 [main] ERROR org.example.ServerConnector - Ошибка десериализации (размер 255 байт)
+java.io.InvalidClassException: org.example.network.Container; local class incompatible: stream classdesc serialVersionUID = 6487958568902823228, local class serialVersionUID = 1
+	at java.base/java.io.ObjectStreamClass.initNonProxy(ObjectStreamClass.java:598)
+	at java.base/java.io.ObjectInputStream.readNonProxyDesc(ObjectInputStream.java:2078)
+	at java.base/java.io.ObjectInputStream.readClassDesc(ObjectInputStream.java:1927)
+	at java.base/java.io.ObjectInputStream.readOrdinaryObject(ObjectInputStream.java:2252)
+	at java.base/java.io.ObjectInputStream.readObject0(ObjectInputStream.java:1762)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:540)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:498)
+	at org.example.ServerConnector.deserialize(ServerConnector.java:94)
+	at org.example.ServerConnector.getRequest(ServerConnector.java:57)
+	at org.example.Server.run(Server.java:121)
+	at org.example.ServerMain.main(ServerMain.java:81)
+2026-05-23 10:45:35.313 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789
+2026-05-23 10:45:54.549 [main] ERROR org.example.ServerConnector - Ошибка десериализации (размер 255 байт)
+java.io.InvalidClassException: org.example.network.Container; local class incompatible: stream classdesc serialVersionUID = 6487958568902823228, local class serialVersionUID = 1
+	at java.base/java.io.ObjectStreamClass.initNonProxy(ObjectStreamClass.java:598)
+	at java.base/java.io.ObjectInputStream.readNonProxyDesc(ObjectInputStream.java:2078)
+	at java.base/java.io.ObjectInputStream.readClassDesc(ObjectInputStream.java:1927)
+	at java.base/java.io.ObjectInputStream.readOrdinaryObject(ObjectInputStream.java:2252)
+	at java.base/java.io.ObjectInputStream.readObject0(ObjectInputStream.java:1762)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:540)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:498)
+	at org.example.ServerConnector.deserialize(ServerConnector.java:94)
+	at org.example.ServerConnector.getRequest(ServerConnector.java:57)
+	at org.example.Server.run(Server.java:121)
+	at org.example.ServerMain.main(ServerMain.java:81)
+2026-05-23 10:46:24.550 [main] ERROR org.example.ServerConnector - Ошибка десериализации (размер 255 байт)
+java.io.InvalidClassException: org.example.network.Container; local class incompatible: stream classdesc serialVersionUID = 6487958568902823228, local class serialVersionUID = 1
+	at java.base/java.io.ObjectStreamClass.initNonProxy(ObjectStreamClass.java:598)
+	at java.base/java.io.ObjectInputStream.readNonProxyDesc(ObjectInputStream.java:2078)
+	at java.base/java.io.ObjectInputStream.readClassDesc(ObjectInputStream.java:1927)
+	at java.base/java.io.ObjectInputStream.readOrdinaryObject(ObjectInputStream.java:2252)
+	at java.base/java.io.ObjectInputStream.readObject0(ObjectInputStream.java:1762)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:540)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:498)
+	at org.example.ServerConnector.deserialize(ServerConnector.java:94)
+	at org.example.ServerConnector.getRequest(ServerConnector.java:57)
+	at org.example.Server.run(Server.java:121)
+	at org.example.ServerMain.main(ServerMain.java:81)
+2026-05-23 10:47:04.565 [main] ERROR org.example.ServerConnector - Ошибка десериализации (размер 255 байт)
+java.io.InvalidClassException: org.example.network.Container; local class incompatible: stream classdesc serialVersionUID = 6487958568902823228, local class serialVersionUID = 1
+	at java.base/java.io.ObjectStreamClass.initNonProxy(ObjectStreamClass.java:598)
+	at java.base/java.io.ObjectInputStream.readNonProxyDesc(ObjectInputStream.java:2078)
+	at java.base/java.io.ObjectInputStream.readClassDesc(ObjectInputStream.java:1927)
+	at java.base/java.io.ObjectInputStream.readOrdinaryObject(ObjectInputStream.java:2252)
+	at java.base/java.io.ObjectInputStream.readObject0(ObjectInputStream.java:1762)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:540)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:498)
+	at org.example.ServerConnector.deserialize(ServerConnector.java:94)
+	at org.example.ServerConnector.getRequest(ServerConnector.java:57)
+	at org.example.Server.run(Server.java:121)
+	at org.example.ServerMain.main(ServerMain.java:81)
+2026-05-23 10:47:44.579 [main] ERROR org.example.ServerConnector - Ошибка десериализации (размер 255 байт)
+java.io.InvalidClassException: org.example.network.Container; local class incompatible: stream classdesc serialVersionUID = 6487958568902823228, local class serialVersionUID = 1
+	at java.base/java.io.ObjectStreamClass.initNonProxy(ObjectStreamClass.java:598)
+	at java.base/java.io.ObjectInputStream.readNonProxyDesc(ObjectInputStream.java:2078)
+	at java.base/java.io.ObjectInputStream.readClassDesc(ObjectInputStream.java:1927)
+	at java.base/java.io.ObjectInputStream.readOrdinaryObject(ObjectInputStream.java:2252)
+	at java.base/java.io.ObjectInputStream.readObject0(ObjectInputStream.java:1762)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:540)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:498)
+	at org.example.ServerConnector.deserialize(ServerConnector.java:94)
+	at org.example.ServerConnector.getRequest(ServerConnector.java:57)
+	at org.example.Server.run(Server.java:121)
+	at org.example.ServerMain.main(ServerMain.java:81)
+2026-05-23 10:53:44.452 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789
+2026-05-23 10:53:44.924 [main] ERROR org.example.ServerConnector - Ошибка десериализации (размер 255 байт)
+java.io.InvalidClassException: org.example.network.Container; local class incompatible: stream classdesc serialVersionUID = 6487958568902823228, local class serialVersionUID = 1
+	at java.base/java.io.ObjectStreamClass.initNonProxy(ObjectStreamClass.java:598)
+	at java.base/java.io.ObjectInputStream.readNonProxyDesc(ObjectInputStream.java:2078)
+	at java.base/java.io.ObjectInputStream.readClassDesc(ObjectInputStream.java:1927)
+	at java.base/java.io.ObjectInputStream.readOrdinaryObject(ObjectInputStream.java:2252)
+	at java.base/java.io.ObjectInputStream.readObject0(ObjectInputStream.java:1762)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:540)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:498)
+	at org.example.ServerConnector.deserialize(ServerConnector.java:94)
+	at org.example.ServerConnector.getRequest(ServerConnector.java:57)
+	at org.example.Server.run(Server.java:121)
+	at org.example.ServerMain.main(ServerMain.java:81)
+2026-05-23 10:54:24.913 [main] ERROR org.example.ServerConnector - Ошибка десериализации (размер 255 байт)
+java.io.InvalidClassException: org.example.network.Container; local class incompatible: stream classdesc serialVersionUID = 6487958568902823228, local class serialVersionUID = 1
+	at java.base/java.io.ObjectStreamClass.initNonProxy(ObjectStreamClass.java:598)
+	at java.base/java.io.ObjectInputStream.readNonProxyDesc(ObjectInputStream.java:2078)
+	at java.base/java.io.ObjectInputStream.readClassDesc(ObjectInputStream.java:1927)
+	at java.base/java.io.ObjectInputStream.readOrdinaryObject(ObjectInputStream.java:2252)
+	at java.base/java.io.ObjectInputStream.readObject0(ObjectInputStream.java:1762)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:540)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:498)
+	at org.example.ServerConnector.deserialize(ServerConnector.java:94)
+	at org.example.ServerConnector.getRequest(ServerConnector.java:57)
+	at org.example.Server.run(Server.java:121)
+	at org.example.ServerMain.main(ServerMain.java:81)
+2026-05-23 10:55:04.943 [main] ERROR org.example.ServerConnector - Ошибка десериализации (размер 255 байт)
+java.io.InvalidClassException: org.example.network.Container; local class incompatible: stream classdesc serialVersionUID = 6487958568902823228, local class serialVersionUID = 1
+	at java.base/java.io.ObjectStreamClass.initNonProxy(ObjectStreamClass.java:598)
+	at java.base/java.io.ObjectInputStream.readNonProxyDesc(ObjectInputStream.java:2078)
+	at java.base/java.io.ObjectInputStream.readClassDesc(ObjectInputStream.java:1927)
+	at java.base/java.io.ObjectInputStream.readOrdinaryObject(ObjectInputStream.java:2252)
+	at java.base/java.io.ObjectInputStream.readObject0(ObjectInputStream.java:1762)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:540)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:498)
+	at org.example.ServerConnector.deserialize(ServerConnector.java:94)
+	at org.example.ServerConnector.getRequest(ServerConnector.java:57)
+	at org.example.Server.run(Server.java:121)
+	at org.example.ServerMain.main(ServerMain.java:81)
+2026-05-23 10:55:44.947 [main] ERROR org.example.ServerConnector - Ошибка десериализации (размер 255 байт)
+java.io.InvalidClassException: org.example.network.Container; local class incompatible: stream classdesc serialVersionUID = 6487958568902823228, local class serialVersionUID = 1
+	at java.base/java.io.ObjectStreamClass.initNonProxy(ObjectStreamClass.java:598)
+	at java.base/java.io.ObjectInputStream.readNonProxyDesc(ObjectInputStream.java:2078)
+	at java.base/java.io.ObjectInputStream.readClassDesc(ObjectInputStream.java:1927)
+	at java.base/java.io.ObjectInputStream.readOrdinaryObject(ObjectInputStream.java:2252)
+	at java.base/java.io.ObjectInputStream.readObject0(ObjectInputStream.java:1762)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:540)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:498)
+	at org.example.ServerConnector.deserialize(ServerConnector.java:94)
+	at org.example.ServerConnector.getRequest(ServerConnector.java:57)
+	at org.example.Server.run(Server.java:121)
+	at org.example.ServerMain.main(ServerMain.java:81)
+2026-05-23 10:56:24.951 [main] ERROR org.example.ServerConnector - Ошибка десериализации (размер 255 байт)
+java.io.InvalidClassException: org.example.network.Container; local class incompatible: stream classdesc serialVersionUID = 6487958568902823228, local class serialVersionUID = 1
+	at java.base/java.io.ObjectStreamClass.initNonProxy(ObjectStreamClass.java:598)
+	at java.base/java.io.ObjectInputStream.readNonProxyDesc(ObjectInputStream.java:2078)
+	at java.base/java.io.ObjectInputStream.readClassDesc(ObjectInputStream.java:1927)
+	at java.base/java.io.ObjectInputStream.readOrdinaryObject(ObjectInputStream.java:2252)
+	at java.base/java.io.ObjectInputStream.readObject0(ObjectInputStream.java:1762)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:540)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:498)
+	at org.example.ServerConnector.deserialize(ServerConnector.java:94)
+	at org.example.ServerConnector.getRequest(ServerConnector.java:57)
+	at org.example.Server.run(Server.java:121)
+	at org.example.ServerMain.main(ServerMain.java:81)
+2026-05-23 10:57:04.962 [main] ERROR org.example.ServerConnector - Ошибка десериализации (размер 255 байт)
+java.io.InvalidClassException: org.example.network.Container; local class incompatible: stream classdesc serialVersionUID = 6487958568902823228, local class serialVersionUID = 1
+	at java.base/java.io.ObjectStreamClass.initNonProxy(ObjectStreamClass.java:598)
+	at java.base/java.io.ObjectInputStream.readNonProxyDesc(ObjectInputStream.java:2078)
+	at java.base/java.io.ObjectInputStream.readClassDesc(ObjectInputStream.java:1927)
+	at java.base/java.io.ObjectInputStream.readOrdinaryObject(ObjectInputStream.java:2252)
+	at java.base/java.io.ObjectInputStream.readObject0(ObjectInputStream.java:1762)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:540)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:498)
+	at org.example.ServerConnector.deserialize(ServerConnector.java:94)
+	at org.example.ServerConnector.getRequest(ServerConnector.java:57)
+	at org.example.Server.run(Server.java:121)
+	at org.example.ServerMain.main(ServerMain.java:81)
+2026-05-23 10:57:38.144 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789
+2026-05-23 10:57:53.639 [main] ERROR org.example.ServerConnector - Ошибка десериализации (размер 255 байт)
+java.io.InvalidClassException: org.example.network.Container; local class incompatible: stream classdesc serialVersionUID = 6487958568902823228, local class serialVersionUID = 1
+	at java.base/java.io.ObjectStreamClass.initNonProxy(ObjectStreamClass.java:598)
+	at java.base/java.io.ObjectInputStream.readNonProxyDesc(ObjectInputStream.java:2078)
+	at java.base/java.io.ObjectInputStream.readClassDesc(ObjectInputStream.java:1927)
+	at java.base/java.io.ObjectInputStream.readOrdinaryObject(ObjectInputStream.java:2252)
+	at java.base/java.io.ObjectInputStream.readObject0(ObjectInputStream.java:1762)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:540)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:498)
+	at org.example.ServerConnector.deserialize(ServerConnector.java:94)
+	at org.example.ServerConnector.getRequest(ServerConnector.java:57)
+	at org.example.Server.run(Server.java:121)
+	at org.example.ServerMain.main(ServerMain.java:81)
+2026-05-23 10:58:23.641 [main] ERROR org.example.ServerConnector - Ошибка десериализации (размер 255 байт)
+java.io.InvalidClassException: org.example.network.Container; local class incompatible: stream classdesc serialVersionUID = 6487958568902823228, local class serialVersionUID = 1
+	at java.base/java.io.ObjectStreamClass.initNonProxy(ObjectStreamClass.java:598)
+	at java.base/java.io.ObjectInputStream.readNonProxyDesc(ObjectInputStream.java:2078)
+	at java.base/java.io.ObjectInputStream.readClassDesc(ObjectInputStream.java:1927)
+	at java.base/java.io.ObjectInputStream.readOrdinaryObject(ObjectInputStream.java:2252)
+	at java.base/java.io.ObjectInputStream.readObject0(ObjectInputStream.java:1762)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:540)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:498)
+	at org.example.ServerConnector.deserialize(ServerConnector.java:94)
+	at org.example.ServerConnector.getRequest(ServerConnector.java:57)
+	at org.example.Server.run(Server.java:121)
+	at org.example.ServerMain.main(ServerMain.java:81)
+2026-05-23 10:59:03.653 [main] ERROR org.example.ServerConnector - Ошибка десериализации (размер 255 байт)
+java.io.InvalidClassException: org.example.network.Container; local class incompatible: stream classdesc serialVersionUID = 6487958568902823228, local class serialVersionUID = 1
+	at java.base/java.io.ObjectStreamClass.initNonProxy(ObjectStreamClass.java:598)
+	at java.base/java.io.ObjectInputStream.readNonProxyDesc(ObjectInputStream.java:2078)
+	at java.base/java.io.ObjectInputStream.readClassDesc(ObjectInputStream.java:1927)
+	at java.base/java.io.ObjectInputStream.readOrdinaryObject(ObjectInputStream.java:2252)
+	at java.base/java.io.ObjectInputStream.readObject0(ObjectInputStream.java:1762)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:540)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:498)
+	at org.example.ServerConnector.deserialize(ServerConnector.java:94)
+	at org.example.ServerConnector.getRequest(ServerConnector.java:57)
+	at org.example.Server.run(Server.java:121)
+	at org.example.ServerMain.main(ServerMain.java:81)
+2026-05-23 10:59:43.663 [main] ERROR org.example.ServerConnector - Ошибка десериализации (размер 255 байт)
+java.io.InvalidClassException: org.example.network.Container; local class incompatible: stream classdesc serialVersionUID = 6487958568902823228, local class serialVersionUID = 1
+	at java.base/java.io.ObjectStreamClass.initNonProxy(ObjectStreamClass.java:598)
+	at java.base/java.io.ObjectInputStream.readNonProxyDesc(ObjectInputStream.java:2078)
+	at java.base/java.io.ObjectInputStream.readClassDesc(ObjectInputStream.java:1927)
+	at java.base/java.io.ObjectInputStream.readOrdinaryObject(ObjectInputStream.java:2252)
+	at java.base/java.io.ObjectInputStream.readObject0(ObjectInputStream.java:1762)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:540)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:498)
+	at org.example.ServerConnector.deserialize(ServerConnector.java:94)
+	at org.example.ServerConnector.getRequest(ServerConnector.java:57)
+	at org.example.Server.run(Server.java:121)
+	at org.example.ServerMain.main(ServerMain.java:81)
+2026-05-23 11:00:23.676 [main] ERROR org.example.ServerConnector - Ошибка десериализации (размер 255 байт)
+java.io.InvalidClassException: org.example.network.Container; local class incompatible: stream classdesc serialVersionUID = 6487958568902823228, local class serialVersionUID = 1
+	at java.base/java.io.ObjectStreamClass.initNonProxy(ObjectStreamClass.java:598)
+	at java.base/java.io.ObjectInputStream.readNonProxyDesc(ObjectInputStream.java:2078)
+	at java.base/java.io.ObjectInputStream.readClassDesc(ObjectInputStream.java:1927)
+	at java.base/java.io.ObjectInputStream.readOrdinaryObject(ObjectInputStream.java:2252)
+	at java.base/java.io.ObjectInputStream.readObject0(ObjectInputStream.java:1762)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:540)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:498)
+	at org.example.ServerConnector.deserialize(ServerConnector.java:94)
+	at org.example.ServerConnector.getRequest(ServerConnector.java:57)
+	at org.example.Server.run(Server.java:121)
+	at org.example.ServerMain.main(ServerMain.java:81)
+2026-05-23 11:01:03.683 [main] ERROR org.example.ServerConnector - Ошибка десериализации (размер 255 байт)
+java.io.InvalidClassException: org.example.network.Container; local class incompatible: stream classdesc serialVersionUID = 6487958568902823228, local class serialVersionUID = 1
+	at java.base/java.io.ObjectStreamClass.initNonProxy(ObjectStreamClass.java:598)
+	at java.base/java.io.ObjectInputStream.readNonProxyDesc(ObjectInputStream.java:2078)
+	at java.base/java.io.ObjectInputStream.readClassDesc(ObjectInputStream.java:1927)
+	at java.base/java.io.ObjectInputStream.readOrdinaryObject(ObjectInputStream.java:2252)
+	at java.base/java.io.ObjectInputStream.readObject0(ObjectInputStream.java:1762)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:540)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:498)
+	at org.example.ServerConnector.deserialize(ServerConnector.java:94)
+	at org.example.ServerConnector.getRequest(ServerConnector.java:57)
+	at org.example.Server.run(Server.java:121)
+	at org.example.ServerMain.main(ServerMain.java:81)
+2026-05-23 11:01:43.697 [main] ERROR org.example.ServerConnector - Ошибка десериализации (размер 255 байт)
+java.io.InvalidClassException: org.example.network.Container; local class incompatible: stream classdesc serialVersionUID = 6487958568902823228, local class serialVersionUID = 1
+	at java.base/java.io.ObjectStreamClass.initNonProxy(ObjectStreamClass.java:598)
+	at java.base/java.io.ObjectInputStream.readNonProxyDesc(ObjectInputStream.java:2078)
+	at java.base/java.io.ObjectInputStream.readClassDesc(ObjectInputStream.java:1927)
+	at java.base/java.io.ObjectInputStream.readOrdinaryObject(ObjectInputStream.java:2252)
+	at java.base/java.io.ObjectInputStream.readObject0(ObjectInputStream.java:1762)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:540)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:498)
+	at org.example.ServerConnector.deserialize(ServerConnector.java:94)
+	at org.example.ServerConnector.getRequest(ServerConnector.java:57)
+	at org.example.Server.run(Server.java:121)
+	at org.example.ServerMain.main(ServerMain.java:81)
+2026-05-23 11:02:23.709 [main] ERROR org.example.ServerConnector - Ошибка десериализации (размер 255 байт)
+java.io.InvalidClassException: org.example.network.Container; local class incompatible: stream classdesc serialVersionUID = 6487958568902823228, local class serialVersionUID = 1
+	at java.base/java.io.ObjectStreamClass.initNonProxy(ObjectStreamClass.java:598)
+	at java.base/java.io.ObjectInputStream.readNonProxyDesc(ObjectInputStream.java:2078)
+	at java.base/java.io.ObjectInputStream.readClassDesc(ObjectInputStream.java:1927)
+	at java.base/java.io.ObjectInputStream.readOrdinaryObject(ObjectInputStream.java:2252)
+	at java.base/java.io.ObjectInputStream.readObject0(ObjectInputStream.java:1762)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:540)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:498)
+	at org.example.ServerConnector.deserialize(ServerConnector.java:94)
+	at org.example.ServerConnector.getRequest(ServerConnector.java:57)
+	at org.example.Server.run(Server.java:121)
+	at org.example.ServerMain.main(ServerMain.java:81)
+2026-05-23 11:03:03.711 [main] ERROR org.example.ServerConnector - Ошибка десериализации (размер 255 байт)
+java.io.InvalidClassException: org.example.network.Container; local class incompatible: stream classdesc serialVersionUID = 6487958568902823228, local class serialVersionUID = 1
+	at java.base/java.io.ObjectStreamClass.initNonProxy(ObjectStreamClass.java:598)
+	at java.base/java.io.ObjectInputStream.readNonProxyDesc(ObjectInputStream.java:2078)
+	at java.base/java.io.ObjectInputStream.readClassDesc(ObjectInputStream.java:1927)
+	at java.base/java.io.ObjectInputStream.readOrdinaryObject(ObjectInputStream.java:2252)
+	at java.base/java.io.ObjectInputStream.readObject0(ObjectInputStream.java:1762)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:540)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:498)
+	at org.example.ServerConnector.deserialize(ServerConnector.java:94)
+	at org.example.ServerConnector.getRequest(ServerConnector.java:57)
+	at org.example.Server.run(Server.java:121)
+	at org.example.ServerMain.main(ServerMain.java:81)
+2026-05-23 11:04:29.807 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789
+2026-05-23 11:04:33.786 [main] ERROR org.example.ServerConnector - Ошибка десериализации (размер 255 байт)
+java.io.InvalidClassException: org.example.network.Container; local class incompatible: stream classdesc serialVersionUID = 6487958568902823228, local class serialVersionUID = 1
+	at java.base/java.io.ObjectStreamClass.initNonProxy(ObjectStreamClass.java:598)
+	at java.base/java.io.ObjectInputStream.readNonProxyDesc(ObjectInputStream.java:2078)
+	at java.base/java.io.ObjectInputStream.readClassDesc(ObjectInputStream.java:1927)
+	at java.base/java.io.ObjectInputStream.readOrdinaryObject(ObjectInputStream.java:2252)
+	at java.base/java.io.ObjectInputStream.readObject0(ObjectInputStream.java:1762)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:540)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:498)
+	at org.example.ServerConnector.deserialize(ServerConnector.java:94)
+	at org.example.ServerConnector.getRequest(ServerConnector.java:57)
+	at org.example.Server.run(Server.java:121)
+	at org.example.ServerMain.main(ServerMain.java:81)
+2026-05-23 11:05:13.785 [main] ERROR org.example.ServerConnector - Ошибка десериализации (размер 255 байт)
+java.io.InvalidClassException: org.example.network.Container; local class incompatible: stream classdesc serialVersionUID = 6487958568902823228, local class serialVersionUID = 1
+	at java.base/java.io.ObjectStreamClass.initNonProxy(ObjectStreamClass.java:598)
+	at java.base/java.io.ObjectInputStream.readNonProxyDesc(ObjectInputStream.java:2078)
+	at java.base/java.io.ObjectInputStream.readClassDesc(ObjectInputStream.java:1927)
+	at java.base/java.io.ObjectInputStream.readOrdinaryObject(ObjectInputStream.java:2252)
+	at java.base/java.io.ObjectInputStream.readObject0(ObjectInputStream.java:1762)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:540)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:498)
+	at org.example.ServerConnector.deserialize(ServerConnector.java:94)
+	at org.example.ServerConnector.getRequest(ServerConnector.java:57)
+	at org.example.Server.run(Server.java:121)
+	at org.example.ServerMain.main(ServerMain.java:81)
+2026-05-23 11:05:53.803 [main] ERROR org.example.ServerConnector - Ошибка десериализации (размер 255 байт)
+java.io.InvalidClassException: org.example.network.Container; local class incompatible: stream classdesc serialVersionUID = 6487958568902823228, local class serialVersionUID = 1
+	at java.base/java.io.ObjectStreamClass.initNonProxy(ObjectStreamClass.java:598)
+	at java.base/java.io.ObjectInputStream.readNonProxyDesc(ObjectInputStream.java:2078)
+	at java.base/java.io.ObjectInputStream.readClassDesc(ObjectInputStream.java:1927)
+	at java.base/java.io.ObjectInputStream.readOrdinaryObject(ObjectInputStream.java:2252)
+	at java.base/java.io.ObjectInputStream.readObject0(ObjectInputStream.java:1762)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:540)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:498)
+	at org.example.ServerConnector.deserialize(ServerConnector.java:94)
+	at org.example.ServerConnector.getRequest(ServerConnector.java:57)
+	at org.example.Server.run(Server.java:121)
+	at org.example.ServerMain.main(ServerMain.java:81)
+2026-05-23 11:11:22.846 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789
+2026-05-23 11:11:32.477 [main] ERROR org.example.ServerConnector - Ошибка десериализации (размер 255 байт)
+java.io.InvalidClassException: org.example.network.Container; local class incompatible: stream classdesc serialVersionUID = 6487958568902823228, local class serialVersionUID = 1
+	at java.base/java.io.ObjectStreamClass.initNonProxy(ObjectStreamClass.java:598)
+	at java.base/java.io.ObjectInputStream.readNonProxyDesc(ObjectInputStream.java:2078)
+	at java.base/java.io.ObjectInputStream.readClassDesc(ObjectInputStream.java:1927)
+	at java.base/java.io.ObjectInputStream.readOrdinaryObject(ObjectInputStream.java:2252)
+	at java.base/java.io.ObjectInputStream.readObject0(ObjectInputStream.java:1762)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:540)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:498)
+	at org.example.ServerConnector.deserialize(ServerConnector.java:94)
+	at org.example.ServerConnector.getRequest(ServerConnector.java:57)
+	at org.example.Server.run(Server.java:121)
+	at org.example.ServerMain.main(ServerMain.java:81)
+2026-05-23 11:12:02.465 [main] ERROR org.example.ServerConnector - Ошибка десериализации (размер 255 байт)
+java.io.InvalidClassException: org.example.network.Container; local class incompatible: stream classdesc serialVersionUID = 6487958568902823228, local class serialVersionUID = 1
+	at java.base/java.io.ObjectStreamClass.initNonProxy(ObjectStreamClass.java:598)
+	at java.base/java.io.ObjectInputStream.readNonProxyDesc(ObjectInputStream.java:2078)
+	at java.base/java.io.ObjectInputStream.readClassDesc(ObjectInputStream.java:1927)
+	at java.base/java.io.ObjectInputStream.readOrdinaryObject(ObjectInputStream.java:2252)
+	at java.base/java.io.ObjectInputStream.readObject0(ObjectInputStream.java:1762)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:540)
+	at java.base/java.io.ObjectInputStream.readObject(ObjectInputStream.java:498)
+	at org.example.ServerConnector.deserialize(ServerConnector.java:94)
+	at org.example.ServerConnector.getRequest(ServerConnector.java:57)
+	at org.example.Server.run(Server.java:121)
+	at org.example.ServerMain.main(ServerMain.java:81)
+2026-05-23 11:12:52.541 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789
+2026-05-23 11:13:09.488 [main] INFO  org.example.ServerConnector - Получена команда: null от 127.0.0.1:57228
+2026-05-23 11:13:09.498 [pool-2-thread-1] INFO  org.example.ServerConnector - Ответ отправлен (1 чанков, 361 байт всего) на 127.0.0.1:57228
+2026-05-23 11:19:10.093 [main] INFO  org.example.ServerConnector - Получена команда: add от 127.0.0.1:57228
+2026-05-23 11:19:10.096 [pool-2-thread-2] INFO  org.example.ServerConnector - Ответ отправлен (1 чанков, 406 байт всего) на 127.0.0.1:57228
+2026-05-23 11:24:19.479 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789
+2026-05-23 11:24:28.692 [main] INFO  org.example.ServerConnector - Получена команда: null от 127.0.0.1:62275
+2026-05-23 11:24:28.701 [pool-2-thread-1] INFO  org.example.ServerConnector - Ответ отправлен (1 чанков, 361 байт всего) на 127.0.0.1:62275
+2026-05-23 11:28:47.985 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789
+2026-05-23 11:28:53.310 [main] INFO  org.example.ServerConnector - Получена команда: null от 127.0.0.1:50327
+2026-05-23 11:28:53.319 [pool-2-thread-1] INFO  org.example.ServerConnector - Ответ отправлен (1 чанков, 361 байт всего) на 127.0.0.1:50327
+2026-05-23 11:31:10.068 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789
+2026-05-23 11:31:28.761 [main] INFO  org.example.ServerConnector - Получена команда: null от 127.0.0.1:52718
+2026-05-23 11:31:28.772 [pool-2-thread-1] INFO  org.example.ServerConnector - Ответ отправлен (1 чанков, 361 байт всего) на 127.0.0.1:52718
+2026-05-23 11:33:05.697 [main] INFO  org.example.ServerConnector - Получена команда: null от 127.0.0.1:58218
+2026-05-23 11:33:05.709 [pool-2-thread-2] INFO  org.example.ServerConnector - Ответ отправлен (1 чанков, 361 байт всего) на 127.0.0.1:58218
+2026-05-23 11:40:15.773 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789
+2026-05-23 11:40:24.206 [main] INFO  org.example.ServerConnector - Получена команда: null от 127.0.0.1:57711
+2026-05-23 11:40:24.218 [pool-2-thread-1] INFO  org.example.ServerConnector - Ответ отправлен (1 чанков, 361 байт всего) на 127.0.0.1:57711
+2026-05-23 11:42:29.995 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789
+2026-05-23 11:42:35.326 [main] INFO  org.example.ServerConnector - Получена команда: null от 127.0.0.1:52199
+2026-05-23 11:42:35.334 [pool-2-thread-1] INFO  org.example.ServerConnector - Ответ отправлен (1 чанков, 361 байт всего) на 127.0.0.1:52199
+2026-05-23 11:44:00.201 [main] INFO  org.example.ServerConnector - Получена команда: null от 127.0.0.1:57054
+2026-05-23 11:44:00.204 [pool-2-thread-2] INFO  org.example.ServerConnector - Ответ отправлен (1 чанков, 361 байт всего) на 127.0.0.1:57054
+2026-05-23 11:44:07.939 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789
+2026-05-23 11:44:13.660 [main] INFO  org.example.ServerConnector - Получена команда: null от 127.0.0.1:60119
+2026-05-23 11:44:13.670 [pool-2-thread-1] INFO  org.example.ServerConnector - Ответ отправлен (1 чанков, 361 байт всего) на 127.0.0.1:60119
+2026-05-23 11:45:20.012 [main] INFO  org.example.ServerConnector - Получена команда: null от 127.0.0.1:55706
+2026-05-23 11:45:20.016 [pool-2-thread-2] INFO  org.example.ServerConnector - Ответ отправлен (1 чанков, 361 байт всего) на 127.0.0.1:55706
+2026-05-23 12:13:25.525 [main] INFO  org.example.ServerConnector - Получена команда: show от 127.0.0.1:55706
+2026-05-23 12:13:25.527 [pool-2-thread-3] INFO  org.example.ServerConnector - Ответ отправлен (1 чанков, 345 байт всего) на 127.0.0.1:55706
+2026-05-23 12:19:09.906 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789
+2026-05-23 12:19:19.471 [main] INFO  org.example.ServerConnector - Получена команда: null от 127.0.0.1:56484
+2026-05-23 12:19:19.475 [pool-2-thread-1] INFO  org.example.ServerConnector - Ответ отправлен (1 чанков, 361 байт всего) на 127.0.0.1:56484
+2026-05-23 12:24:03.794 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789
+2026-05-23 12:24:09.855 [main] INFO  org.example.ServerConnector - Получена команда: null от 127.0.0.1:61216
+2026-05-23 12:24:09.859 [pool-2-thread-1] INFO  org.example.ServerConnector - Ответ отправлен (1 чанков, 361 байт всего) на 127.0.0.1:61216
+2026-05-23 12:25:24.535 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789
+2026-05-23 12:25:29.936 [main] INFO  org.example.ServerConnector - Получена команда: null от 127.0.0.1:52227
+2026-05-23 12:25:29.941 [pool-2-thread-1] INFO  org.example.ServerConnector - Ответ отправлен (1 чанков, 361 байт всего) на 127.0.0.1:52227
+2026-05-23 12:30:33.034 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789
+2026-05-23 12:30:44.213 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789
+2026-05-23 12:30:51.570 [main] INFO  org.example.ServerConnector - Получена команда: null от 127.0.0.1:54214
+2026-05-23 12:30:51.575 [pool-2-thread-1] INFO  org.example.ServerConnector - Ответ отправлен (1 чанков, 361 байт всего) на 127.0.0.1:54214
+2026-05-23 12:33:25.995 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789
+2026-05-23 12:33:31.359 [main] INFO  org.example.ServerConnector - Получена команда: null от 127.0.0.1:51883
+2026-05-23 12:33:31.364 [pool-2-thread-1] INFO  org.example.ServerConnector - Ответ отправлен (1 чанков, 361 байт всего) на 127.0.0.1:51883
+2026-05-23 12:36:19.517 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789
+2026-05-23 12:36:24.682 [main] INFO  org.example.ServerConnector - Получена команда: null от 127.0.0.1:62543
+2026-05-23 12:36:24.687 [pool-2-thread-1] INFO  org.example.ServerConnector - Ответ отправлен (1 чанков, 361 байт всего) на 127.0.0.1:62543
+2026-05-23 12:41:06.918 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789
+2026-05-23 12:41:10.080 [main] INFO  org.example.ServerConnector - Получена команда: null от 127.0.0.1:58537
+2026-05-23 12:41:10.085 [pool-2-thread-1] INFO  org.example.ServerConnector - Ответ отправлен (1 чанков, 361 байт всего) на 127.0.0.1:58537
+2026-05-23 12:47:30.179 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789
+2026-05-23 12:47:36.275 [main] INFO  org.example.ServerConnector - Получена команда: null от 127.0.0.1:59265
+2026-05-23 12:47:36.280 [pool-2-thread-1] INFO  org.example.ServerConnector - Ответ отправлен (1 чанков, 361 байт всего) на 127.0.0.1:59265
+2026-05-23 12:55:16.062 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789
+2026-05-23 12:55:23.831 [main] INFO  org.example.ServerConnector - Получена команда: null от 127.0.0.1:53613
+2026-05-23 12:55:23.836 [pool-2-thread-1] INFO  org.example.ServerConnector - Ответ отправлен (1 чанков, 361 байт всего) на 127.0.0.1:53613
+2026-05-23 13:20:10.296 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789
+2026-05-23 13:20:15.058 [main] INFO  org.example.ServerConnector - Получена команда: null от 127.0.0.1:64087
+2026-05-23 13:20:15.067 [pool-2-thread-1] INFO  org.example.ServerConnector - Ответ отправлен (1 чанков, 361 байт всего) на 127.0.0.1:64087
+2026-05-23 13:25:18.850 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789
+2026-05-23 13:25:23.333 [main] INFO  org.example.ServerConnector - Получена команда: null от 127.0.0.1:64058
+2026-05-23 13:25:23.344 [pool-2-thread-1] INFO  org.example.ServerConnector - Ответ отправлен (1 чанков, 361 байт всего) на 127.0.0.1:64058
+2026-05-23 13:27:41.474 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789
+2026-05-23 13:27:53.920 [main] INFO  org.example.ServerConnector - Получена команда: null от 127.0.0.1:62785
+2026-05-23 13:27:53.930 [pool-2-thread-1] INFO  org.example.ServerConnector - Ответ отправлен (1 чанков, 361 байт всего) на 127.0.0.1:62785
+2026-05-23 13:33:20.902 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789
+2026-05-23 13:34:25.867 [main] INFO  org.example.ServerConnector - Получена команда: null от 127.0.0.1:50366
+2026-05-23 13:34:25.880 [pool-2-thread-1] INFO  org.example.ServerConnector - Ответ отправлен (1 чанков, 361 байт всего) на 127.0.0.1:50366
+2026-05-23 13:38:09.699 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789
+2026-05-23 13:38:18.068 [main] INFO  org.example.ServerConnector - Получена команда: null от 127.0.0.1:60247
+2026-05-23 13:38:18.077 [pool-2-thread-1] INFO  org.example.ServerConnector - Ответ отправлен (1 чанков, 361 байт всего) на 127.0.0.1:60247
+2026-05-23 13:40:23.679 [main] INFO  org.example.ServerConnector - Получена команда: shuffle от 127.0.0.1:60247
+2026-05-23 13:40:23.683 [pool-2-thread-2] INFO  org.example.ServerConnector - Ответ отправлен (1 чанков, 350 байт всего) на 127.0.0.1:60247
+2026-05-23 13:42:52.816 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789
+2026-05-23 13:43:01.772 [main] INFO  org.example.ServerConnector - Получена команда: null от 127.0.0.1:53122
+2026-05-23 13:43:01.785 [pool-2-thread-1] INFO  org.example.ServerConnector - Ответ отправлен (1 чанков, 361 байт всего) на 127.0.0.1:53122
+2026-05-23 13:46:41.328 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789
+2026-05-23 13:46:47.914 [main] INFO  org.example.ServerConnector - Получена команда: null от 127.0.0.1:63068
+2026-05-23 13:46:47.925 [pool-2-thread-1] INFO  org.example.ServerConnector - Ответ отправлен (1 чанков, 361 байт всего) на 127.0.0.1:63068
+2026-05-23 13:50:46.542 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789
+2026-05-23 13:50:54.694 [main] INFO  org.example.ServerConnector - Получена команда: null от 127.0.0.1:59828
+2026-05-23 13:50:54.704 [pool-2-thread-1] INFO  org.example.ServerConnector - Ответ отправлен (1 чанков, 361 байт всего) на 127.0.0.1:59828
+2026-05-23 14:01:00.631 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789
+2026-05-23 14:01:19.601 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789
+2026-05-23 14:01:23.390 [main] INFO  org.example.ServerConnector - Получен пакет размером 255 байт от 127.0.0.1:59009
+2026-05-23 14:01:23.414 [main] INFO  org.example.ServerConnector - Получена команда: null от 127.0.0.1:59009
+2026-05-23 14:01:23.424 [pool-2-thread-1] INFO  org.example.ServerConnector - Ответ отправлен (361 байт) на 127.0.0.1:59009
+2026-05-23 14:07:00.883 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789
+2026-05-23 14:07:04.598 [main] INFO  org.example.ServerConnector - Получена команда: null от 127.0.0.1:58125
+2026-05-23 14:07:04.609 [pool-2-thread-1] INFO  org.example.ServerConnector - Ответ отправлен (1 чанков, 350 байт всего) на 127.0.0.1:58125
+2026-05-23 14:07:04.638 [main] INFO  org.example.ServerConnector - Получена команда: null от 127.0.0.1:58126
+2026-05-23 14:07:04.641 [pool-2-thread-2] INFO  org.example.ServerConnector - Ответ отправлен (1 чанков, 350 байт всего) на 127.0.0.1:58126
+2026-05-23 14:07:14.656 [main] INFO  org.example.ServerConnector - Получена команда: null от 127.0.0.1:60809
+2026-05-23 14:07:14.658 [pool-2-thread-3] INFO  org.example.ServerConnector - Ответ отправлен (1 чанков, 350 байт всего) на 127.0.0.1:60809
+2026-05-23 14:13:56.025 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789
+2026-05-23 14:14:06.651 [main] INFO  org.example.ServerConnector - Получена команда: null от 127.0.0.1:50450
+2026-05-23 14:14:06.664 [pool-2-thread-1] INFO  org.example.ServerConnector - Ответ отправлен (1 чанков, 361 байт всего) на 127.0.0.1:50450
+2026-05-23 14:36:53.284 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789
+2026-05-23 14:37:54.413 [main] INFO  org.example.ServerConnector - Получена команда: null от 127.0.0.1:58272
+2026-05-23 14:37:54.425 [pool-2-thread-1] INFO  org.example.ServerConnector - Ответ отправлен (1 чанков, 361 байт всего) на 127.0.0.1:58272
+2026-05-23 14:49:54.507 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789
+2026-05-23 14:50:04.194 [main] INFO  org.example.ServerConnector - Получена команда: null от 127.0.0.1:56506
+2026-05-23 14:50:04.206 [pool-2-thread-1] INFO  org.example.ServerConnector - Ответ отправлен (1 чанков, 361 байт всего) на 127.0.0.1:56506
+2026-05-23 14:50:17.444 [main] INFO  org.example.ServerConnector - Получена команда: info от 127.0.0.1:56506
+2026-05-23 14:50:17.447 [pool-2-thread-2] INFO  org.example.ServerConnector - Ответ отправлен (1 чанков, 350 байт всего) на 127.0.0.1:56506
+2026-05-23 14:56:47.373 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789
+2026-05-23 14:58:22.629 [main] INFO  org.example.ServerConnector - Получена команда: null от 127.0.0.1:58688
+2026-05-23 14:58:22.640 [pool-2-thread-1] INFO  org.example.ServerConnector - Ответ отправлен (1 чанков, 361 байт всего) на 127.0.0.1:58688
+2026-05-23 15:38:07.513 [main] INFO  org.example.ServerConnector - Сервер запущен на порту 6789
+2026-05-23 15:39:00.416 [main] INFO  org.example.ServerConnector - Получена команда: create_user от 127.0.0.1:49666
+2026-05-23 15:39:00.626 [pool-2-thread-1] INFO  org.example.ServerConnector - Ответ отправлен (1 чанков, 402 байт всего) на 127.0.0.1:49666
+2026-05-23 15:41:38.802 [main] INFO  org.example.ServerConnector - Получена команда: login от 127.0.0.1:49666
+2026-05-23 15:41:38.807 [pool-2-thread-2] INFO  org.example.ServerConnector - Ответ отправлен (1 чанков, 368 байт всего) на 127.0.0.1:49666
+2026-05-23 15:44:10.192 [main] INFO  org.example.ServerConnector - Получена команда: login от 127.0.0.1:49666
+2026-05-23 15:44:10.196 [pool-2-thread-3] INFO  org.example.ServerConnector - Ответ отправлен (1 чанков, 368 байт всего) на 127.0.0.1:49666
+2026-05-23 15:45:13.697 [main] INFO  org.example.ServerConnector - Получена команда: login от 127.0.0.1:49666
+2026-05-23 15:45:13.701 [pool-2-thread-4] INFO  org.example.ServerConnector - Ответ отправлен (1 чанков, 368 байт всего) на 127.0.0.1:49666
+2026-05-23 15:45:36.603 [main] INFO  org.example.ServerConnector - Получена команда: create_user от 127.0.0.1:49666
+2026-05-23 15:45:36.871 [pool-2-thread-5] INFO  org.example.ServerConnector - Ответ отправлен (1 чанков, 402 байт всего) на 127.0.0.1:49666
